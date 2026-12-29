@@ -85,7 +85,8 @@ h2.sec{font-family:var(--display);font-weight:400;font-size:clamp(36px,5.5vw,64p
 .services span{font-size:13px;color:var(--muted)}
 .terms{margin:24px 0 0;font-size:14px}
 .terms b{font-weight:600}
-.contact{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:28px}
+.contact{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:28px}
+@media (max-width:1100px){.contact{grid-template-columns:repeat(2,minmax(0,1fr))}}
 .contact>div{border-top:1px solid var(--ink);padding-top:12px;min-width:0}
 .contact .v{font-size:18px;margin-top:6px;overflow-wrap:anywhere}
 footer{padding-block:28px;border-top:1px solid var(--line);display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;font-size:12px;color:var(--muted)}
@@ -159,6 +160,7 @@ nav.top a.other{color:var(--accent)}
     <h2 class="sec" id="contact-t">Contact</h2>
     <div class="contact">
       <div><div class="k">E-mail</div><div class="v" id="mail">mercier.lea.2003@gmail.com</div><button type="button" class="copy" data-copy="mercier.lea.2003@gmail.com" data-target="mail">Copier l'adresse</button></div>
+      <div><div class="k">Téléphone</div><div class="v" id="tel"><a href="tel:+33782289220">07 82 28 92 20</a></div><button type="button" class="copy" data-copy="07 82 28 92 20" data-target="tel">Copier le numéro</button></div>
       <div><div class="k">Instagram</div><div class="v"><a href="https://www.instagram.com/leamercierpro/" target="_blank" rel="noopener">@leamercierpro</a></div></div>
       <div><div class="k">Représentation</div><div class="v">Sans agent, contact direct</div></div>
     </div>
@@ -191,7 +193,7 @@ nav.top a.other{color:var(--accent)}
   let x=null;lb.addEventListener("touchstart",e=>{x=e.touches[0].clientX},{passive:true});
   lb.addEventListener("touchend",e=>{if(x===null)return;const d=e.changedTouches[0].clientX-x;if(Math.abs(d)>50)step(d<0?1:-1);x=null;});
   document.querySelectorAll("[data-copy]").forEach(b=>b.addEventListener("click",()=>{
-    const t=b.dataset.copy, done=()=>{b.textContent="Adresse copiée"}, fb=()=>{const r=document.createRange();r.selectNodeContents(document.getElementById(b.dataset.target));const s=getSelection();s.removeAllRanges();s.addRange(r);b.textContent="Adresse sélectionnée"};
+    const t=b.dataset.copy, done=()=>{b.textContent="Copié"}, fb=()=>{const r=document.createRange();r.selectNodeContents(document.getElementById(b.dataset.target));const s=getSelection();s.removeAllRanges();s.addRange(r);b.textContent="Sélectionné, à copier"};
     try{navigator.clipboard.writeText(t).then(done,fb)}catch(_){fb()}
   }));
 })();
