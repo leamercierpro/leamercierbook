@@ -78,6 +78,7 @@ h1{font-family:var(--display);font-weight:400;font-size:clamp(60px,10vw,132px);l
 .portraits .cap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;font-family:var(--mono);font-size:11px;letter-spacing:.1em;color:var(--muted);margin-top:10px}
 section{padding-block:clamp(48px,7vw,96px);border-top:1px solid var(--line)}
 h2.sec{font-family:var(--display);font-weight:400;font-size:clamp(40px,6vw,72px);line-height:1;margin:0 0 28px}
+.reg-intro{max-width:62ch;color:var(--muted);margin:-12px 0 24px}.reg-intro a{color:var(--ink)}
 .reg-index{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 48px;padding:0;list-style:none}
 .reg-index a{display:block;text-decoration:none;font-size:12px;letter-spacing:.12em;text-transform:uppercase;padding:10px 14px;border:1px solid var(--line);border-radius:999px;color:var(--muted)}
 .reg-index a:hover{color:var(--ink);border-color:var(--ink)}
@@ -112,7 +113,7 @@ h2.sec{font-family:var(--display);font-weight:400;font-size:clamp(40px,6vw,72px)
 .asset strong{display:block;font-family:var(--display);font-weight:400;font-size:24px;line-height:1.15;margin-bottom:4px}
 .asset span{font-size:13px;color:var(--muted)}
 .langs{margin:0;font-size:15px}
-.contact{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:28px}
+.contact{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:28px}
 @media (max-width:1100px){.contact{grid-template-columns:repeat(2,minmax(0,1fr))}}
 .contact>div{border-top:1px solid var(--ink);padding-top:12px;min-width:0}
 .contact .v{font-size:18px;margin-top:6px;overflow-wrap:anywhere}
@@ -154,8 +155,8 @@ nav.top a.other{color:var(--accent)}
   </header>
 
   <div class="portraits" aria-label="Portraits de casting">
-    <div class="jrow tall"><figure style="--ar:0.7500"><button type="button" class="ph" data-id="s01" aria-label="Agrandir : Portrait naturel en couleur, col roulé noir"><img src="img/s01.jpg" width="1125" height="1500" alt="Portrait naturel en couleur, col roulé noir" decoding="async"></button></figure><figure style="--ar:0.8000"><button type="button" class="ph" data-id="s02" aria-label="Agrandir : En pied en couleur, t-shirt marron et pantalon jaune"><img src="img/s02.jpg" width="1200" height="1500" alt="En pied en couleur, t-shirt marron et pantalon jaune" decoding="async"></button></figure><figure style="--ar:0.7453"><button type="button" class="ph" data-id="s03" aria-label="Agrandir : Portrait de face, fond beige, t-shirt marine"><img src="img/s03.jpg" width="1118" height="1500" alt="Portrait de face, fond beige, t-shirt marine" decoding="async"></button></figure></div>
-    <div class="cap"><span>Naturel · En pied · Portrait</span><span>Photos couleur au naturel</span></div>
+    <div class="jrow tall"><figure style="--ar:0.7500"><button type="button" class="ph" data-id="s01" aria-label="Agrandir : Photo du jour, sans maquillage, col roulé noir"><img src="img/s01.jpg" width="1125" height="1500" alt="Photo du jour, sans maquillage, col roulé noir" decoding="async"></button></figure><figure style="--ar:0.8000"><button type="button" class="ph" data-id="s02" aria-label="Agrandir : En pied en couleur, t-shirt marron et pantalon jaune"><img src="img/s02.jpg" width="1200" height="1500" alt="En pied en couleur, t-shirt marron et pantalon jaune" decoding="async"></button></figure><figure style="--ar:0.7453"><button type="button" class="ph" data-id="s03" aria-label="Agrandir : Portrait de face, fond beige, t-shirt marine"><img src="img/s03.jpg" width="1118" height="1500" alt="Portrait de face, fond beige, t-shirt marine" decoding="async"></button></figure></div>
+    <div class="cap"><span>Photo du jour · En pied · Portrait</span><span>Photos couleur au naturel</span></div>
   </div>
 
 
@@ -168,6 +169,7 @@ nav.top a.other{color:var(--accent)}
   </section>
   <section id="registres" aria-labelledby="reg-t">
     <h2 class="sec" id="reg-t">Registres</h2>
+    <p class="reg-intro">Portraits studio classés par univers de jeu. Pour me voir jouer, regardez la <a href="#videos">bande démo et le self-tape</a>.</p>
     <ul class="reg-index"><li><a href="#comedie">Comédie</a></li><li><a href="#drame">Drame</a></li><li><a href="#thriller">Thriller · Fantastique</a></li><li><a href="#caractere">Caractère · Action</a></li></ul>
     
     <article class="reg" id="comedie">
@@ -225,7 +227,6 @@ nav.top a.other{color:var(--accent)}
       <div><div class="k">E-mail</div><div class="v" id="mail">mercier.lea.2003@gmail.com</div><button type="button" class="copy" data-copy="mercier.lea.2003@gmail.com" data-target="mail">Copier l'adresse</button></div>
       <div><div class="k">Téléphone</div><div class="v" id="tel"><a href="tel:+33782289220">07 82 28 92 20</a></div><button type="button" class="copy" data-copy="07 82 28 92 20" data-target="tel">Copier le numéro</button></div>
       <div><div class="k">Instagram</div><div class="v"><a href="https://www.instagram.com/leamercierpro/" target="_blank" rel="noopener">@leamercierpro</a></div></div>
-      <div><div class="k">Représentation</div><div class="v">Sans agent, contact direct</div></div>
     </div><p class="terms">Pas de nudité. Engageable en local en Île-de-France et en Savoie, ailleurs si le déplacement est pris en charge.</p>
   </section>
 
